@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darshini & Pavan — Wedding Invitation</title>
+  <meta name="description" content="Join us in celebrating the wedding of Darshini & Pavan." />
+  <meta name="theme-color" content="#FBF7F0" />
+  <!-- Link preview (WhatsApp etc.) — og:image must be an absolute URL -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://garvityag.github.io/darshini-pavan-invite/" />
+  <meta property="og:title" content="Darshini & Pavan — Wedding Invitation" />
+  <meta property="og:description" content="Join us in celebrating our wedding." />
+  <meta property="og:image" content="https://garvityag.github.io/darshini-pavan-invite/assets/images/og-cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="top">
+    <div class="hero__inner reveal">
+      <p class="eyebrow">Together with their families</p>
+      <h1 class="names">
+        <span>Darshini</span>
+        <span class="amp">&amp;</span>
+        <span>Pavan</span>
+      </h1>
+      <p class="hero__line">request the pleasure of your company</p>
+      <div class="divider" aria-hidden="true"></div>
+      <p class="hero__date" data-field="date-display">[Wedding Date]</p>
+      <p class="hero__place" data-field="city">[City]</p>
+    </div>
+    <a href="#countdown" class="scroll-cue" aria-label="Scroll down">↓</a>
+  </header>
+
+  <!-- ============ COUNTDOWN ============ -->
+  <section class="section countdown" id="countdown">
+    <p class="eyebrow reveal">Counting down</p>
+    <div class="countdown__grid reveal" id="countdown-grid">
+      <div><span id="cd-days">00</span><small>Days</small></div>
+      <div><span id="cd-hours">00</span><small>Hours</small></div>
+      <div><span id="cd-mins">00</span><small>Minutes</small></div>
+      <div><span id="cd-secs">00</span><small>Seconds</small></div>
+    </div>
+  </section>
+
+  <!-- ============ STORY ============ -->
+  <section class="section story" id="story">
+    <p class="eyebrow reveal">Our story</p>
+    <h2 class="reveal">Two paths, one journey</h2>
+    <p class="story__text reveal">
+      [Placeholder: 2–3 lines about how Darshini & Pavan met. Keep it short and warm.]
+    </p>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <!-- Photos come from CONFIG.photos in script.js; section is removed if empty -->
+  <section class="section gallery" id="gallery">
+    <p class="eyebrow reveal">Moments</p>
+    <h2 class="reveal">Us, so far</h2>
+    <div class="gallery__grid" id="gallery-grid"></div>
+  </section>
+
+  <!-- ============ EVENTS ============ -->
+  <section class="section events" id="events">
+    <p class="eyebrow reveal">The celebrations</p>
+    <h2 class="reveal">Events</h2>
+    <div class="events__list" id="events-list">
+      <!-- Rendered from EVENTS in script.js -->
+    </div>
+    <button type="button" class="btn events__cal-all reveal" id="cal-all">Add all events to calendar</button>
+  </section>
+
+  <!-- ============ VENUE ============ -->
+  <section class="section venue" id="venue">
+    <p class="eyebrow reveal">Venue</p>
+    <h2 class="reveal" data-field="venue-name">[Venue Name]</h2>
+    <p class="venue__addr reveal" data-field="venue-address">[Full venue address]</p>
+    <a class="btn reveal" id="map-link" href="#" target="_blank" rel="noopener">Open in Google Maps</a>
+  </section>
+
+  <!-- ============ RSVP ============ -->
+  <section class="section rsvp" id="rsvp">
+    <p class="eyebrow reveal">Kindly respond</p>
+    <h2 class="reveal">RSVP</h2>
+    <form class="rsvp__form reveal" id="rsvp-form">
+      <label>Name<input type="text" name="name" required /></label>
+      <label>Number of guests<input type="number" name="guests" min="1" max="10" value="1" required /></label>
+      <label>Attending?
+        <select name="attending">
+          <option>Joyfully accepts</option>
+          <option>Regretfully declines</option>
+        </select>
+      </label>
+      <label>Message (optional)<textarea name="message" rows="3"></textarea></label>
+      <button type="submit" class="btn btn--solid">Send RSVP on WhatsApp</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p class="footer__names">Darshini &amp; Pavan</p>
+    <p class="footer__note">With love and blessings · <span data-field="hashtag">#DarshiniWedsPavan</span></p>
+  </footer>
+
+  <!-- Shown only when CONFIG.musicSrc is set -->
+  <button type="button" class="music-toggle" id="music-toggle" aria-pressed="false" aria-label="Background music" hidden>
+    <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M9 18.5a2.5 2.5 0 1 1-2-2.45V5l12-2v11.5a2.5 2.5 0 1 1-2-2.45V6.36L9 7.7z"/></svg>
+    <span>Music off</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
